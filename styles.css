@@ -1,5 +1,5 @@
 /* =========================================================
-   진주 황제아로마마사지 · 사천 로망스마사지 — 경남 매장 안내 허브
+   진주 황제아로마마사지 — 매장 안내
    ========================================================= */
 
 :root{
@@ -11,9 +11,6 @@
   --gold:#d4af37;
   --gold-2:#e7cd85;
   --gold-dim:#9a8038;
-  --teal:#3fb8aa;
-  --teal-2:#8fe3d8;
-  --teal-dim:#2a7d75;
   --ink:#f4f1ea;
   --ink-soft:#dcd7cc;
   --muted:#a49e93;
@@ -35,7 +32,7 @@ body{
   margin:0;
   background:
     radial-gradient(1100px 600px at 12% -6%, rgba(212,175,55,.10), transparent 60%),
-    radial-gradient(1000px 560px at 92% 8%, rgba(63,184,170,.09), transparent 60%),
+    radial-gradient(1000px 560px at 92% 8%, rgba(212,175,55,.05), transparent 60%),
     var(--bg);
   color:var(--ink-soft);
   font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
@@ -73,8 +70,8 @@ strong{font-weight:700;color:var(--ink)}
 .brand-mark{
   display:grid;place-items:center;width:38px;height:38px;border-radius:10px;
   border:1px solid rgba(212,175,55,.5);color:var(--gold-2);
-  font-size:.86rem;font-weight:700;letter-spacing:-0.04em;
-  background:linear-gradient(150deg,rgba(212,175,55,.16),rgba(63,184,170,.08));
+  font-size:.8rem;font-weight:700;letter-spacing:-0.04em;
+  background:linear-gradient(150deg,rgba(212,175,55,.16),rgba(212,175,55,.04));
 }
 .brand-text{display:flex;flex-direction:column;line-height:1.15}
 .brand-text strong{font-size:1rem;letter-spacing:-0.03em}
@@ -110,7 +107,6 @@ strong{font-weight:700;color:var(--ink)}
 }
 .hero h1{font-size:clamp(2.1rem,5.4vw,3.5rem);letter-spacing:-0.04em;margin-bottom:18px}
 .hero h1 .gold{color:var(--gold-2)}
-.hero h1 .teal{color:var(--teal-2)}
 .hero-lead{max-width:640px;font-size:clamp(1rem,1.7vw,1.12rem);color:#cfc9bd;margin-bottom:26px}
 .hero-chips{display:flex;flex-wrap:wrap;gap:12px}
 .chip{
@@ -119,31 +115,28 @@ strong{font-weight:700;color:var(--ink)}
   font-size:.92rem;font-weight:600;color:var(--ink);transition:border-color .2s,background .2s,transform .2s;
 }
 .chip:hover{transform:translateY(-1px);background:rgba(255,255,255,.08)}
-.chip-jinju:hover{border-color:rgba(212,175,55,.6)}
-.chip-sacheon:hover{border-color:rgba(63,184,170,.6)}
+.chip-gold:hover{border-color:rgba(212,175,55,.6)}
 .dot{width:8px;height:8px;border-radius:50%}
 .dot-gold{background:var(--gold);box-shadow:0 0 0 4px rgba(212,175,55,.18)}
-.dot-teal{background:var(--teal);box-shadow:0 0 0 4px rgba(63,184,170,.18)}
 
 /* ---------- Section head ---------- */
-.hub{padding:clamp(48px,7vw,84px) 0 clamp(40px,6vw,64px)}
+.hub{padding:clamp(48px,7vw,84px) 0 clamp(24px,4vw,44px)}
+.price-section{padding:clamp(24px,4vw,44px) 0 clamp(40px,6vw,64px)}
 .section-head{max-width:640px;margin-bottom:clamp(28px,4vw,44px)}
 .section-head h2{font-size:clamp(1.7rem,3.4vw,2.3rem);margin-bottom:10px}
 .section-lead{margin:0;color:var(--muted);font-size:1rem}
 
-/* ---------- Cards ---------- */
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,32px);align-items:stretch}
+/* ---------- Store card ---------- */
 .card{
-  display:flex;flex-direction:column;overflow:hidden;
+  display:flex;flex-direction:column;overflow:hidden;max-width:920px;
   background:linear-gradient(180deg,var(--panel-2),var(--panel));
   border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
   transition:transform .25s ease,border-color .25s ease;
 }
 .card:hover{transform:translateY(-3px)}
-.card-jinju:hover{border-color:rgba(212,175,55,.42)}
-.card-sacheon:hover{border-color:rgba(63,184,170,.42)}
+.card-gold:hover{border-color:rgba(212,175,55,.42)}
 
-.card-photo{position:relative;display:block;aspect-ratio:16/10;overflow:hidden;background:#111}
+.card-photo{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:#111}
 .card-photo img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
 .card:hover .card-photo img{transform:scale(1.04)}
 .card-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(10,10,12,.82) 100%)}
@@ -151,13 +144,10 @@ strong{font-weight:700;color:var(--ink)}
   position:absolute;left:18px;bottom:16px;z-index:1;
   padding:5px 12px;border-radius:999px;font-size:.78rem;font-weight:700;letter-spacing:.02em;
 }
-.badge-jinju{background:rgba(212,175,55,.16);border:1px solid rgba(212,175,55,.55);color:var(--gold-2)}
-.badge-sacheon{background:rgba(63,184,170,.16);border:1px solid rgba(63,184,170,.55);color:var(--teal-2)}
+.badge-gold{background:rgba(212,175,55,.16);border:1px solid rgba(212,175,55,.55);color:var(--gold-2)}
 
 .card-body{display:flex;flex-direction:column;flex:1;padding:clamp(22px,3vw,30px)}
-.card-region{margin:0 0 4px;font-size:.8rem;font-weight:600;letter-spacing:.08em;color:var(--muted)}
-.card-jinju .card-region{color:var(--gold-dim)}
-.card-sacheon .card-region{color:var(--teal-dim)}
+.card-region{margin:0 0 4px;font-size:.8rem;font-weight:600;letter-spacing:.08em;color:var(--gold-dim)}
 .card-body h3{font-size:clamp(1.45rem,2.6vw,1.8rem);margin-bottom:10px}
 .card-desc{margin:0 0 20px;color:#c8c2b7;font-size:.96rem}
 
@@ -173,17 +163,10 @@ strong{font-weight:700;color:var(--ink)}
   margin:0 0 22px;padding:16px 18px;border-radius:14px;
   background:rgba(255,255,255,.03);border:1px solid var(--line);
 }
-.price-title{display:block;font-size:.78rem;font-weight:700;letter-spacing:.1em;color:var(--muted);margin-bottom:10px}
-.card-jinju .price-title{color:var(--gold-dim)}
-.card-sacheon .price-title{color:var(--teal-dim)}
+.price-title{display:block;font-size:.78rem;font-weight:700;letter-spacing:.1em;color:var(--gold-dim);margin-bottom:10px}
 .prices ul{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .prices li{display:flex;flex-direction:column;gap:2px;font-size:.86rem;color:var(--muted);text-align:center;padding:8px 4px;border-radius:10px;background:rgba(255,255,255,.025)}
-.prices li strong{font-size:1.06rem;letter-spacing:-0.01em}
-.card-jinju .prices li strong{color:var(--gold-2)}
-.card-sacheon .prices li strong{color:var(--teal-2)}
-.prices .price-grid{grid-template-columns:repeat(2,1fr)}
-.prices .price-grid .wide{grid-column:1/-1;flex-direction:row;justify-content:center;gap:10px;align-items:baseline}
-.prices .price-grid li span{font-size:.82rem}
+.prices li strong{font-size:1.06rem;letter-spacing:-0.01em;color:var(--gold-2)}
 
 .card-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;align-items:center}
 .btn{
@@ -192,20 +175,47 @@ strong{font-weight:700;color:var(--ink)}
   transition:transform .2s ease,background .2s ease,border-color .2s ease,filter .2s ease;
 }
 .btn:hover{transform:translateY(-1px)}
-.btn-jinju{background:linear-gradient(180deg,var(--gold-2),var(--gold));color:#1a1405}
-.btn-jinju:hover{filter:brightness(1.06)}
-.btn-sacheon{background:linear-gradient(180deg,var(--teal-2),var(--teal));color:#06211e}
-.btn-sacheon:hover{filter:brightness(1.06)}
+.btn-gold{background:linear-gradient(180deg,var(--gold-2),var(--gold));color:#1a1405}
+.btn-gold:hover{filter:brightness(1.06)}
 .btn-ghost{border:1px solid rgba(255,255,255,.22);color:var(--ink);background:transparent}
 .btn-ghost:hover{border-color:rgba(255,255,255,.45);background:rgba(255,255,255,.05)}
 .btn-text{padding:8px 2px;color:var(--muted);font-weight:600;font-size:.88rem}
 .btn-text:hover{color:var(--ink)}
 
+/* ---------- Price section ---------- */
+.price-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.price-card{
+  padding:22px;border-radius:var(--radius);
+  background:linear-gradient(180deg,var(--panel-2),var(--panel));
+  border:1px solid var(--line);
+}
+.price-card h3{font-size:1.12rem;margin-bottom:14px;color:var(--gold-2)}
+.price-card ul{display:grid;gap:10px}
+.price-card li{
+  display:grid;grid-template-columns:auto 1fr;column-gap:10px;align-items:baseline;
+  padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.025);
+  border:1px solid var(--line);
+}
+.price-card li span{font-size:.84rem;color:var(--muted);font-weight:600}
+.price-card li strong{font-size:1.02rem;color:var(--ink);text-align:right;font-variant-numeric:tabular-nums}
+.price-card li em{grid-column:1/-1;font-style:normal;font-size:.78rem;color:var(--muted)}
+
+.price-mix{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.price-mix-item{
+  display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;
+  padding:18px 22px;border-radius:var(--radius);
+  background:linear-gradient(120deg,rgba(212,175,55,.07),rgba(255,255,255,.02));
+  border:1px solid var(--line);
+}
+.price-mix-item span{color:var(--muted);font-size:.9rem;font-weight:600}
+.price-mix-item strong{color:var(--gold-2);font-size:1.12rem;font-variant-numeric:tabular-nums;margin-left:auto}
+.price-mix-item em{flex:0 0 100%;font-style:normal;font-size:.78rem;color:var(--muted);text-align:right}
+
 /* ---------- Notice ---------- */
 .notice{padding:clamp(24px,4vw,40px) 0 clamp(44px,7vw,72px)}
 .notice-inner{
   padding:clamp(22px,3vw,32px);border-radius:var(--radius);
-  background:linear-gradient(120deg,rgba(212,175,55,.07),rgba(63,184,170,.06));
+  background:linear-gradient(120deg,rgba(212,175,55,.07),rgba(212,175,55,.02));
   border:1px solid var(--line);
 }
 .notice h2{font-size:1.15rem;margin-bottom:12px}
@@ -215,7 +225,7 @@ strong{font-weight:700;color:var(--ink)}
 
 /* ---------- Footer ---------- */
 .site-footer{border-top:1px solid var(--line);background:rgba(6,6,8,.7);padding:clamp(28px,4vw,44px) 0 26px}
-.footer-inner{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 32px}
+.footer-inner{display:grid;grid-template-columns:minmax(0,1fr);gap:20px 32px}
 .footer-inner strong{display:block;margin-bottom:4px;font-size:.95rem}
 .footer-inner p{margin:0;font-size:.86rem;color:var(--muted)}
 .footer-inner a{color:var(--ink-soft);border-bottom:1px solid rgba(255,255,255,.2)}
@@ -224,7 +234,8 @@ strong{font-weight:700;color:var(--ink)}
 
 /* ---------- Responsive ---------- */
 @media (max-width:900px){
-  .cards{grid-template-columns:1fr}
+  .price-cards{grid-template-columns:1fr}
+  .price-mix{grid-template-columns:1fr}
 }
 @media (max-width:640px){
   :root{--header-h:64px}
@@ -233,7 +244,6 @@ strong{font-weight:700;color:var(--ink)}
   .hero{padding-top:52px}
   .hero-bg{opacity:.3}
   .prices ul{grid-template-columns:repeat(3,1fr)}
-  .footer-inner{grid-template-columns:1fr}
   .fact{flex-direction:column;gap:2px}
   .fact dt{flex:none}
 }
