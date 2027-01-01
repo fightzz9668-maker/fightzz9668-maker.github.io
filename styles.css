@@ -222,6 +222,8 @@ strong{font-weight:700;color:var(--ink)}
 .notice ul{display:grid;gap:8px}
 .notice li{position:relative;padding-left:16px;font-size:.94rem;color:#c8c2b7}
 .notice li::before{content:"";position:absolute;left:0;top:.72em;width:5px;height:5px;border-radius:50%;background:var(--gold)}
+.notice-inner p a{color:var(--gold-2);border-bottom:1px solid rgba(212,175,55,.4)}
+.notice-inner p a:hover{color:#f4e4b0}
 
 /* ---------- Footer ---------- */
 .site-footer{border-top:1px solid var(--line);background:rgba(6,6,8,.7);padding:clamp(28px,4vw,44px) 0 26px}
